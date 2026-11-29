@@ -1,0 +1,32 @@
+# secrets
+td_bridge/.token
+
+# big / reinstallable: python venv and the SD-Turbo model (~2.4 GB)
+tools/venv/
+tools/models/
+
+# music and split stems (copyrighted, large)
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.aiff
+stems/
+
+# runtime output of the AI generators
+projects/stars/nebula/
+projects/cells/ai/
+
+# TouchDesigner auto backups, debug renders, mac junk
+Backup/
+preview_*.png
+trail_debug.png
+.DS_Store
+__pycache__/
+
+# only the stars (space) project is published
+projects/cells/
+projects/*.toe
+projects/build_spectrum.py
+projects/preview.png
+/*.toe

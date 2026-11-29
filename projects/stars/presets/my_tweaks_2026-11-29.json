@@ -1,0 +1,19 @@
+{
+  "Sensitivity": 0.12,
+  "Starsize": 0.02710000053048134,
+  "Fade": 0.11100000143051147,
+  "Gravity": 0.6,
+  "Swirl": 0.5,
+  "Drift": 0.23999999463558197,
+  "Corona": 1.3700000047683716,
+  "Nebula": 1.1799999475479126,
+  "Merge": 0.25,
+  "Exposure": 1.6,
+  "Trails": 0.96,
+  "Trailglow": 0.7,
+  "Bloom": 0.6,
+  "Launch": 0.15,
+  "Scatter": 0.3,
+  "Mergerange": 0.18,
+  "Fadein": 1.2
+}
