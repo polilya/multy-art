@@ -30,3 +30,4 @@ projects/*.toe
 projects/build_spectrum.py
 projects/preview.png
 /*.toe
+*.zip
